@@ -23,7 +23,7 @@ jobs:
           cypress: true
 
       - name: cypress run
-        uses: cypress-io/github-action@v6
+        uses: cypress-io/github-action@ff1bfba8c015f37c569bbd298653c288a1914cb6 # v7.4.12
         env:
           REACT_APP_API_HOST: http://localhost:3636
           REACT_APP_GRAASP_DOMAIN: localhost
@@ -61,7 +61,7 @@ jobs:
           path: cypress/videos
 
       - name: coverage report
-        run: npx nyc report --reporter=text-summary
+        run: yarn nyc report --reporter=text-summary
 
       - name: coverage commit status
         run: |

@@ -5,6 +5,7 @@
     "lib": ["es5", "dom", "ES2021.String"],
     "types": ["cypress", "node"],
     "strictNullChecks": false,
+    "strictPropertyInitialization": false,
     "strict": true,
     "sourceMap": false
   },
