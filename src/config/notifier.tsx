@@ -3,8 +3,8 @@ import axios from 'axios';
 import { toast } from 'react-toastify';
 
 import { Notifier, ROUTINES } from '@graasp/apps-query-client';
-import { FAILURE_MESSAGES } from '@graasp/translations';
 
+import { FAILURE_MESSAGES } from './constants';
 import i18n from './i18n';
 
 const {
