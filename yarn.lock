@@ -9981,6 +9981,7 @@ __metadata:
     lodash.clonedeep: 4.5.0
     lodash.groupby: 4.6.0
     lodash.mapvalues: 4.6.0
+    nyc: 15.1.0
     plotly.js-basic-dist-min: 2.27.1
     prettier: 2.8.8
     prop-types: 15.8.1
